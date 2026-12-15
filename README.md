@@ -1,0 +1,1 @@
+# Generalista2026
